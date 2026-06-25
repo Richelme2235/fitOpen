@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitOpen | Seu treino em movimento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section id="splash" class="screen active">
+        <div class="brand-card">
+          <div class="brand-mark">FO</div>
+          <h1>FitOpen</h1>
+          <p>Treinos, planos e acompanhamento em um só lugar.</p>
+        </div>
+      </section>
+
+      <section id="signup" class="screen">
+        <div class="panel">
+          <div class="hero-copy">
+            <p class="eyebrow">Bem-vindo ao FitOpen</p>
+            <h2>Crie sua conta</h2>
+            <p>Comece sua jornada com um cadastro rápido e seguro.</p>
+          </div>
+
+          <form id="signupForm" class="form-card">
+            <label for="name">Nome completo</label>
+            <input id="name" name="name" type="text" placeholder="Digite seu nome" required />
+
+            <label for="cpf">CPF</label>
+            <input id="cpf" name="cpf" type="text" inputmode="numeric" placeholder="000.000.000-00" required />
+
+            <label for="phone">Número de telefone</label>
+            <input id="phone" name="phone" type="tel" placeholder="(00) 00000-0000" required />
+
+            <p id="signupError" class="form-error" aria-live="polite"></p>
+            <button type="submit">Continuar</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="plans" class="screen">
+        <div class="panel plans-panel">
+          <div class="section-header">
+            <p class="eyebrow">Escolha seu plano</p>
+            <h2>Encontre a assinatura ideal para você</h2>
+            <p>Planos simples, flexíveis e pensados para manter sua rotina em movimento.</p>
+          </div>
+
+          <div class="plans-grid">
+            <article class="plan-card" data-plan="mensal">
+              <h3>Mensal</h3>
+              <p class="price">R$ 130/mês</p>
+              <p>Ideal para quem quer começar com liberdade.</p>
+              <button type="button" class="plan-btn">Selecionar</button>
+            </article>
+
+            <article class="plan-card featured" data-plan="semestral">
+              <span class="badge">Mais vantajoso</span>
+              <h3>Semestral</h3>
+              <p class="price">R$ 115 a cada 6 meses</p>
+              <p>Mais economia para quem quer manter o ritmo.</p>
+              <button type="button" class="plan-btn">Selecionar</button>
+            </article>
+
+            <article class="plan-card" data-plan="anual">
+              <h3>Anual</h3>
+              <p class="price">R$ 100 por ano</p>
+              <p>Planejamento completo com melhor custo-benefício.</p>
+              <button type="button" class="plan-btn">Selecionar</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="payment" class="screen">
+        <div class="panel payment-panel">
+          <div class="section-header">
+            <p class="eyebrow">Pagamento</p>
+            <h2>Finalize sua assinatura</h2>
+            <p>Revise os detalhes do plano e escolha como pagar.</p>
+          </div>
+
+          <div class="summary-card">
+            <p class="summary-label">Plano selecionado</p>
+            <h3 id="planSummary">-</h3>
+            <p id="planPrice">-</p>
+          </div>
+
+          <form id="paymentForm" class="payment-form">
+            <label class="payment-option">
+              <input type="radio" name="payment" value="Pix" checked />
+              <span>Pix</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="Cartão" />
+              <span>Cartão de crédito</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="Boleto" />
+              <span>Boleto</span>
+            </label>
+
+            <button type="submit">Concluir pagamento</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="dashboard" class="screen">
+        <div class="panel dashboard-panel">
+          <div class="section-header">
+            <p class="eyebrow">Área do aluno</p>
+            <h2 id="dashboardName">Olá, aluno</h2>
+            <p>Seu plano já está ativo e aqui está o resumo da sua rotina.</p>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <p class="stat-label">Plano</p>
+              <h3 id="dashboardPlan">-</h3>
+            </article>
+            <article class="stat-card">
+              <p class="stat-label">Dias de treino</p>
+              <h3 id="dashboardDays">-</h3>
+            </article>
+            <article class="stat-card">
+              <p class="stat-label">Uso do app</p>
+              <h3 id="dashboardUsage">-</h3>
+            </article>
+          </div>
+
+          <div class="info-grid">
+            <article class="info-card">
+              <h3>Máquinas recomendadas</h3>
+              <ul>
+                <li>Esteira</li>
+                <li>Bicicleta</li>
+                <li>Halteres</li>
+                <li>Aparelho funcional</li>
+              </ul>
+            </article>
+            <article class="info-card">
+              <h3>Instrutor recomendado</h3>
+              <p id="dashboardInstructor">-</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
